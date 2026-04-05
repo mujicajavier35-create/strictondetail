@@ -1,0 +1,23 @@
+@import "tailwindcss" source("../");
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: #09090b; /* zinc-950 */
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Ensure date/select inputs render dark in all browsers */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
